@@ -1,5 +1,7 @@
 # Awesome Robot Benchmarks and Tasks
 
+**Website directory:** [Browse on RoboGoGoGo](https://robogogogo.com/resource/robobench/).
+
 A curated guide to robot tasks, evaluation suites and official results. Covers manipulation, embodied interaction, navigation, locomotion, safety and robotics computing.
 
 **24 curated projects and resources.** Last source review: **2 December 2026**.
