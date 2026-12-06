@@ -4,7 +4,7 @@
 
 A curated guide to robot tasks, evaluation suites and official results. Covers manipulation, embodied interaction, navigation, locomotion, safety and robotics computing.
 
-**24 curated projects and resources.** Last source review: **2 December 2026**.
+**27 curated projects and resources.** Baseline source review: **2 December 2026**; new benchmark sources checked **6 December 2026**.
 
 Choose a capability, then a protocol matching the robot and observations. Record the exact revision, task/split, robot/controller, sensors, training/adaptation budget, seeds and episode limit. Compare success or return alongside relevant safety/cost metrics and trial counts.
 
@@ -29,6 +29,7 @@ Choose a capability, then a protocol matching the robot and observations. Record
 
 | Project | What it provides | Available artifacts and terms |
 |---|---|---|
+| [FINEST](https://github.com/Awilekong/FINEST) | Precision insertion with controlled clearance, exploratory demonstration generation and wrist force–torque observations. | **Tasks / generation tools** · [MIT code](https://github.com/Awilekong/FINEST/blob/main/LICENSE) · [paper and examples](https://awilekong.github.io/FINEST-Paper/). Reported evaluations start with the part already grasped; the project site still marks its dataset download as forthcoming. |
 | [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) | Language-conditioned manipulation and lifelong-learning task suites. | **Tasks** · [MIT code](https://github.com/Lifelong-Robot-Learning/LIBERO/blob/master/LICENSE); single-task and lifelong-learning protocols use different evaluation settings. |
 | [Meta-World](https://github.com/Farama-Foundation/Metaworld) | Multi-task and meta-learning manipulation environments. | **Tasks** · [MIT code](https://github.com/Farama-Foundation/Metaworld/blob/main/LICENSE); identify the multi-task/meta-learning split. |
 | [ManiSkill](https://github.com/haosulab/ManiSkill) | GPU-parallel manipulation tasks, demonstrations and evaluation tooling. | **Tasks** · [Apache-2.0 code](https://github.com/haosulab/ManiSkill/blob/main/LICENSE); assets include separate CC BY-NC 4.0 terms. |
@@ -62,6 +63,7 @@ Choose a capability, then a protocol matching the robot and observations. Record
 
 | Project | What it provides | Available artifacts and terms |
 |---|---|---|
+| [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) | Unified simulation and physical manipulation evaluation across generalization, precision, long-horizon, memory and open-task settings. | **Evaluation / physical setup** · [MIT code](https://github.com/RoboDojo-Benchmark/RoboDojo/blob/main/LICENSE) · [official protocol and leaderboard](https://robodojo-benchmark.com/). Simulation and physical tracks have separate tasks and setup requirements. |
 | [SimplerEnv](https://github.com/simpler-env/SimplerEnv) | Simulation-based evaluation of real-robot manipulation policies. | **Evaluation** · [MIT code](https://github.com/simpler-env/SimplerEnv/blob/main/LICENSE); visual-matching conditions matter; simulation scores do not establish physical success. |
 | [RoboVerse](https://github.com/RoboVerseOrg/RoboVerse) | Shared policy evaluation entry, result schema and information-access tiers. | **Evaluation** · [Apache-2.0 code](https://github.com/RoboVerseOrg/RoboVerse/blob/main/LICENSE); record information-access tier and supported engine/release pair. |
 
@@ -69,6 +71,7 @@ Choose a capability, then a protocol matching the robot and observations. Record
 
 | Project | What it provides | Available artifacts and terms |
 |---|---|---|
+| [RoboSynChallenge](https://github.com/EDEM-AI/RoboSynChallenge) | Synthetic-data learning with simulation qualification and standardized physical bimanual evaluation. | **Evaluation / physical setup** · [Apache-2.0 code](https://github.com/EDEM-AI/RoboSynChallenge/blob/main/LICENSE) · [official benchmark](https://robosyn-bench.net/). Match the challenge task, training-data condition and physical protocol; code and dataset terms are separate. |
 | [FurnitureBench](https://github.com/clvrai/furniture-bench) | Real-world furniture assembly with collection and learning tooling. | **Physical setup** · [MIT code](https://github.com/clvrai/furniture-bench/blob/main/LICENSE); hardware, reset procedure and data terms are separate. |
 | [Functional Manipulation Benchmark](https://functional-manipulation-benchmark.github.io/) | Physical assembly and manipulation tasks with multimodal demonstrations. | **Physical setup** · [task and data guide](https://functional-manipulation-benchmark.github.io/dataset/index.html); verify artifact-specific reuse terms. |
 
@@ -90,6 +93,7 @@ Use upstream protocols and their submission rules. These are source links, not s
 
 | Resource | Official entry point | How to read it |
 |---|---|---|
+| RoboDojo / RoboSynChallenge | [RoboDojo leaderboard](https://robodojo-benchmark.com/leaderboard) · [RoboSynChallenge results](https://edem-ai.github.io/robosynchallenge.github.io/#/leaderboard) | Compare within each published task, information-access and evaluation protocol; simulation qualification is distinct from physical performance. |
 | RoboTwin | [Leaderboard](https://robotwin-platform.github.io/leaderboard) | Match the task release and evaluation settings before comparing policies. |
 | RoboVerse | [Repository evaluation and leaderboard links](https://github.com/RoboVerseOrg/RoboVerse) | Follow the committed result schema, information-access tiers and linked leaderboard. |
 | LIBERO | [Evaluation instructions](https://github.com/Lifelong-Robot-Learning/LIBERO) | Keep single-task and lifelong-learning protocols distinct; report the suite and task order. |
