@@ -4,7 +4,7 @@
 
 A curated guide to robot tasks, evaluation suites and official results. Covers manipulation, embodied interaction, navigation, locomotion, safety and robotics computing.
 
-**27 curated projects and resources.** Baseline source review: **2 December 2026**; new benchmark sources checked **6 December 2026**.
+**28 curated projects and resources.** Baseline source review: **2 December 2026**; new benchmark sources checked **6 December 2026**; RoboColosseum protocol and artifacts checked **7 December 2026**.
 
 Choose a capability, then a protocol matching the robot and observations. Record the exact revision, task/split, robot/controller, sensors, training/adaptation budget, seeds and episode limit. Compare success or return alongside relevant safety/cost metrics and trial counts.
 
@@ -71,6 +71,7 @@ Choose a capability, then a protocol matching the robot and observations. Record
 
 | Project | What it provides | Available artifacts and terms |
 |---|---|---|
+| [RoboColosseum](https://github.com/RoboColosseum/RoboColosseum) | Physical robot evaluation with separate Open (paired preference) and Fine-tune (shared demonstration budget) tracks. | **Public protocol / physical setup** · [protocol guide](https://huggingface.co/docs/lerobot/main/en/robocolosseum) · [Apache-2.0 rollout data](https://huggingface.co/datasets/RoboColosseum/RoboColosseum-25K). Hardware/evaluation access is separate. No root license was found in the inspected [client repository](https://github.com/RoboColosseum/robocolosseum-client); verify code reuse terms. |
 | [RoboSynChallenge](https://github.com/EDEM-AI/RoboSynChallenge) | Synthetic-data learning with simulation qualification and standardized physical bimanual evaluation. | **Evaluation / physical setup** · [Apache-2.0 code](https://github.com/EDEM-AI/RoboSynChallenge/blob/main/LICENSE) · [official benchmark](https://robosyn-bench.net/). Match the challenge task, training-data condition and physical protocol; code and dataset terms are separate. |
 | [FurnitureBench](https://github.com/clvrai/furniture-bench) | Real-world furniture assembly with collection and learning tooling. | **Physical setup** · [MIT code](https://github.com/clvrai/furniture-bench/blob/main/LICENSE); hardware, reset procedure and data terms are separate. |
 | [Functional Manipulation Benchmark](https://functional-manipulation-benchmark.github.io/) | Physical assembly and manipulation tasks with multimodal demonstrations. | **Physical setup** · [task and data guide](https://functional-manipulation-benchmark.github.io/dataset/index.html); verify artifact-specific reuse terms. |
@@ -94,6 +95,7 @@ Use upstream protocols and their submission rules. These are source links, not s
 | Resource | Official entry point | How to read it |
 |---|---|---|
 | RoboDojo / RoboSynChallenge | [RoboDojo leaderboard](https://robodojo-benchmark.com/leaderboard) · [RoboSynChallenge results](https://edem-ai.github.io/robosynchallenge.github.io/#/leaderboard) | Compare within each published task, information-access and evaluation protocol; simulation qualification is distinct from physical performance. |
+| RoboColosseum | [Leaderboard](https://robocolosseum.ai/leaderboard) · [track definitions](https://github.com/RoboColosseum/RoboColosseum) | Keep paired human preferences separate from fixed-budget fine-tuning results; compare the same robot, task and track. |
 | RoboTwin | [Leaderboard](https://robotwin-platform.github.io/leaderboard) | Match the task release and evaluation settings before comparing policies. |
 | RoboVerse | [Repository evaluation and leaderboard links](https://github.com/RoboVerseOrg/RoboVerse) | Follow the committed result schema, information-access tiers and linked leaderboard. |
 | LIBERO | [Evaluation instructions](https://github.com/Lifelong-Robot-Learning/LIBERO) | Keep single-task and lifelong-learning protocols distinct; report the suite and task order. |
