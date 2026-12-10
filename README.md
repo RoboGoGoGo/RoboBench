@@ -90,6 +90,8 @@ Choose a capability, then a protocol matching the robot and observations. Record
 
 ## Official results and leaderboards
 
+Browse the [interactive leaderboard directory](https://robogogogo.com/resource/robobench/leaderboards/) or use the [machine-readable directory](data/leaderboards.json). See [curation and validation instructions](data/README.md).
+
 Use upstream protocols and their submission rules. These are source links, not scores reproduced by this directory.
 
 | Resource | Official entry point | How to read it |
