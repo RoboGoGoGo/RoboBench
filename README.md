@@ -10,6 +10,8 @@ Choose a capability, then a protocol matching the robot and observations. Record
 
 **Availability:** **Tasks** / **Task library** expose environments; **Evaluation** supplies a policy-testing workflow; **Physical setup** requires real hardware. **Alpha** and **Restricted use** identify release or access limits.
 
+**Evaluation tip.** Before comparing policies, fix the benchmark revision, evaluation split and success rule. Report paired wins and losses by task. A higher average can hide a task that stopped working.
+
 ## Contents
 
 - [Manipulation tasks and suites](#manipulation-tasks-and-suites)
