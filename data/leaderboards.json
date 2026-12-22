@@ -36,11 +36,11 @@
       "capabilities": ["manipulation"],
       "settings": ["physical", "simulation"],
       "publisher": "RoboDojo project",
-      "url": "https://robodojo-benchmark.com/leaderboard",
+      "url": "https://robodojo-benchmark.com/leaderboard#robodojo",
       "sourceUrl": "https://robodojo-benchmark.com/leaderboard/protocol",
-      "summary": "Simulation and real-robot tracks examine several dimensions of generalist manipulation.",
-      "metrics": "Progress scores, success rates and capability breakdowns",
-      "compare": "Keep the simulation/real track, embodiment, training setting and scoring dimension fixed when comparing entries."
+      "summary": "RoboDojo-Sim ranks manipulation policies across five capabilities. RealWorld, Agent and Generalization have separate views.",
+      "metrics": "Score measures progress. SR measures task completion.",
+      "compare": "Match the robot, metric and verification status. The Agent average excludes Open. Use Separate mode to keep starred entries with rule deviations out of the ranking."
     },
     {
       "id": "phail",

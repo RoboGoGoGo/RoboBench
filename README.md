@@ -19,6 +19,7 @@ Choose a capability, then a protocol matching the robot and observations. Record
 - [Control, locomotion and safety](#control-locomotion-and-safety)
 - [Policy evaluation and transfer protocols](#policy-evaluation-and-transfer-protocols)
   - [RoboDojo paper guide](#robodojo-paper-guide)
+  - [RoboDojo leaderboards](#robodojo-leaderboards)
 - [Physical robot benchmarks](#physical-robot-benchmarks)
 - [Robotics computing benchmarks](#robotics-computing-benchmarks)
 - [Related research-restricted suites](#related-research-restricted-suites)
@@ -80,7 +81,19 @@ Can a robot pick the right object after the example has disappeared? In one conv
 
 The team uses XPolicyLab to run policies in both settings. The physical tasks differ from the simulated ones, so subtracting the two averages cannot tell you how much performance a policy loses when moving to hardware.
 
-[Evaluation code](https://github.com/RoboDojo-Benchmark/RoboDojo) · [Project and task examples](https://robodojo-benchmark.com/) · [Current leaderboard](https://robodojo-benchmark.com/leaderboard)
+[Evaluation code](https://github.com/RoboDojo-Benchmark/RoboDojo) · [Project and task examples](https://robodojo-benchmark.com/) · [Current leaderboard](https://robodojo-benchmark.com/leaderboard#robodojo)
+
+### RoboDojo leaderboards
+
+Choose **Score** to compare progress or **SR** to compare how often robots finish. The order can change when you switch metrics. The [official protocol](https://robodojo-benchmark.com/leaderboard/protocol) explains how to check whether an entry is still awaiting verification.
+
+| Official view | What to compare |
+|---|---|
+| [Sim · main leaderboard](https://robodojo-benchmark.com/leaderboard#robodojo) | The full average covers five capabilities. The adjacent average excludes Open. Agent rows here carry no rank. |
+| [RealWorld](https://robodojo-benchmark.com/leaderboard#realworld) | Compare the same robot across policies. The overall average can hide large differences between ARX X5, Piper and Piper X. |
+| [Agent](https://robodojo-benchmark.com/leaderboard#agent) | Four capabilities count equally, excluding Open. Use Separate mode to keep entries with documented rule deviations (*) out of the main ranking. |
+| [Generalization](https://robodojo-benchmark.com/leaderboard#generalization) | Compare Gen-Std with Gen-Rand for the same model to see how it handles randomized scenes. |
+| [Per-task details](https://robodojo-benchmark.com/leaderboard#per-task) | Inspect individual tasks to see where a change in the average came from. |
 
 ## Physical robot benchmarks
 
@@ -111,7 +124,8 @@ Use upstream protocols and their submission rules. These are source links, not s
 
 | Resource | Official entry point | How to read it |
 |---|---|---|
-| RoboDojo / RoboSynChallenge | [RoboDojo leaderboard](https://robodojo-benchmark.com/leaderboard) · [RoboSynChallenge results](https://edem-ai.github.io/robosynchallenge.github.io/#/leaderboard) | Compare within each published task, information-access and evaluation protocol; simulation qualification is distinct from physical performance. |
+| RoboDojo | [Main leaderboard](https://robodojo-benchmark.com/leaderboard#robodojo) · [Guide to all views](#robodojo-leaderboards) | Match the track, metric and included capabilities. |
+| RoboSynChallenge | [RoboSynChallenge results](https://edem-ai.github.io/robosynchallenge.github.io/#/leaderboard) | Read simulation qualification and physical performance separately. |
 | RoboColosseum | [Leaderboard](https://robocolosseum.ai/leaderboard) · [track definitions](https://github.com/RoboColosseum/RoboColosseum) | Keep paired human preferences separate from fixed-budget fine-tuning results; compare the same robot, task and track. |
 | RoboTwin | [Leaderboard](https://robotwin-platform.github.io/leaderboard) | Match the task release and evaluation settings before comparing policies. |
 | RoboVerse | [Repository evaluation and leaderboard links](https://github.com/RoboVerseOrg/RoboVerse) | Follow the committed result schema, information-access tiers and linked leaderboard. |
