@@ -18,6 +18,7 @@ Choose a capability, then a protocol matching the robot and observations. Record
 - [Embodied household and navigation tasks](#embodied-household-and-navigation-tasks)
 - [Control, locomotion and safety](#control-locomotion-and-safety)
 - [Policy evaluation and transfer protocols](#policy-evaluation-and-transfer-protocols)
+  - [RoboDojo paper guide](#robodojo-paper-guide)
 - [Physical robot benchmarks](#physical-robot-benchmarks)
 - [Robotics computing benchmarks](#robotics-computing-benchmarks)
 - [Related research-restricted suites](#related-research-restricted-suites)
@@ -65,9 +66,21 @@ Choose a capability, then a protocol matching the robot and observations. Record
 
 | Project | What it provides | Available artifacts and terms |
 |---|---|---|
-| [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) | Unified simulation and physical manipulation evaluation across generalization, precision, long-horizon, memory and open-task settings. | **Evaluation / physical setup** · [MIT code](https://github.com/RoboDojo-Benchmark/RoboDojo/blob/main/LICENSE) · [official protocol and leaderboard](https://robodojo-benchmark.com/). Simulation and physical tracks have separate tasks and setup requirements. |
+| [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) | 42 simulation tasks test generalization, memory, precision, long sequences and open-vocabulary instructions. A separate suite covers 18 physical tasks across three robot platforms. | **Evaluation / physical setup** · [Paper](https://arxiv.org/abs/2607.04434v3) · [Reading guide](#robodojo-paper-guide) · [MIT code](https://github.com/RoboDojo-Benchmark/RoboDojo/blob/main/LICENSE) · [Protocol](https://robodojo-benchmark.com/leaderboard/protocol) |
 | [SimplerEnv](https://github.com/simpler-env/SimplerEnv) | Simulation-based evaluation of real-robot manipulation policies. | **Evaluation** · [MIT code](https://github.com/simpler-env/SimplerEnv/blob/main/LICENSE); visual-matching conditions matter; simulation scores do not establish physical success. |
 | [RoboVerse](https://github.com/RoboVerseOrg/RoboVerse) | Shared policy evaluation entry, result schema and information-access tiers. | **Evaluation** · [Apache-2.0 code](https://github.com/RoboVerseOrg/RoboVerse/blob/main/LICENSE); record information-access tier and supported engine/release pair. |
+
+### RoboDojo paper guide
+
+**Tianxing Chen et al.** · [RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434v3) · Revised 8 July 2026 · Reviewed 22 December 2026
+
+Can a robot pick the right object after the example has disappeared? In one conveyor task, the robot sees an object pass out of view. It must remember the category and pick a matching item from a later group. A failed pick could reflect a lost memory, a wrong choice or a missed grasp. Check which object the robot reached for before interpreting the final outcome.
+
+[Table 1 in the paper](https://arxiv.org/html/2607.04434v3#S5.T1) shows why the breakdown matters. In the July simulation results, Hy-Embodied-0.5-VLA averaged 8.80% success. It reached 14.92% on long sequences and 0.58% on open-vocabulary tasks. When evaluating a policy update, check which capabilities improved and which regressed. Read the progress score and the percentage of completed tasks separately.
+
+The team uses XPolicyLab to run policies in both settings. The physical tasks differ from the simulated ones, so subtracting the two averages cannot tell you how much performance a policy loses when moving to hardware.
+
+[Evaluation code](https://github.com/RoboDojo-Benchmark/RoboDojo) · [Project and task examples](https://robodojo-benchmark.com/) · [Current leaderboard](https://robodojo-benchmark.com/leaderboard)
 
 ## Physical robot benchmarks
 
@@ -111,6 +124,7 @@ Use upstream protocols and their submission rules. These are source links, not s
 |---|---|
 | Language-conditioned tabletop manipulation | LIBERO, CALVIN, VLABench |
 | Multi-task or meta-learning manipulation | Meta-World, ManiSkill |
+| Diagnosing manipulation failures by capability | [RoboDojo](#robodojo-paper-guide) |
 | Household and long-horizon activity | RoboCasa365, BEHAVIOR-1K, ALFRED |
 | Navigation or rearrangement | Habitat-Lab |
 | Whole-body control | HumanoidBench, LocoMuJoCo, DeepMind Control Suite |
