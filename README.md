@@ -4,7 +4,7 @@
 
 A curated guide to robot tasks, evaluation suites and official results. Covers manipulation, embodied interaction, navigation, locomotion, safety and robotics computing.
 
-**28 curated projects and resources.** Baseline source review: **2 December 2026**; new benchmark sources checked **6 December 2026**; RoboColosseum protocol and artifacts checked **7 December 2026**.
+**29 curated projects and resources.** Baseline source review: **2 December 2026**; new benchmark sources checked **6 December 2026**; RoboColosseum protocol and artifacts checked **7 December 2026**. AXIS-Bench sources checked **24 December 2026**.
 
 Choose a capability, then a protocol matching the robot and observations. Record the exact revision, task/split, robot/controller, sensors, training/adaptation budget, seeds and episode limit. Compare success or return alongside relevant safety/cost metrics and trial counts.
 
@@ -67,6 +67,7 @@ Choose a capability, then a protocol matching the robot and observations. Record
 
 | Project | What it provides | Available artifacts and terms |
 |---|---|---|
+| [AXIS-Bench](https://axis-bench.github.io/) | Compare weighting, filtering and quality tags during vision-language-action pretraining on AXIS Robotics demonstrations. Measure performance after fine-tuning on 24 target tasks. | **Evaluation** · [Apache-2.0 code](https://github.com/axis-bench/axis-bench) · [paper](https://arxiv.org/abs/2610.18869) · [CC BY 4.0 pretraining corpus](https://huggingface.co/datasets/axisrobotics/qvla-v1-corpus). Check each checkpoint and dataset separately. |
 | [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) | 42 simulation tasks test generalization, memory, precision, long sequences and open-vocabulary instructions. A separate suite covers 18 physical tasks across three robot platforms. | **Evaluation / physical setup** · [Paper](https://arxiv.org/abs/2607.04434v3) · [Reading guide](#robodojo-paper-guide) · [MIT code](https://github.com/RoboDojo-Benchmark/RoboDojo/blob/main/LICENSE) · [Protocol](https://robodojo-benchmark.com/leaderboard/protocol) |
 | [SimplerEnv](https://github.com/simpler-env/SimplerEnv) | Simulation-based evaluation of real-robot manipulation policies. | **Evaluation** · [MIT code](https://github.com/simpler-env/SimplerEnv/blob/main/LICENSE); visual-matching conditions matter; simulation scores do not establish physical success. |
 | [RoboVerse](https://github.com/RoboVerseOrg/RoboVerse) | Shared policy evaluation entry, result schema and information-access tiers. | **Evaluation** · [Apache-2.0 code](https://github.com/RoboVerseOrg/RoboVerse/blob/main/LICENSE); record information-access tier and supported engine/release pair. |
@@ -78,6 +79,8 @@ Choose a capability, then a protocol matching the robot and observations. Record
 Can a robot pick the right object after the example has disappeared? In one conveyor task, the robot sees an object pass out of view. It must remember the category and pick a matching item from a later group. A failed pick could reflect a lost memory, a wrong choice or a missed grasp. Check which object the robot reached for before interpreting the final outcome.
 
 [Table 1 in the paper](https://arxiv.org/html/2607.04434v3#S5.T1) shows why the breakdown matters. In the July simulation results, Hy-Embodied-0.5-VLA averaged 8.80% success. It reached 14.92% on long sequences and 0.58% on open-vocabulary tasks. When evaluating a policy update, check which capabilities improved and which regressed. Read the progress score and the percentage of completed tasks separately.
+
+[AXIS Robotics’ analysis](https://axisrobotics.ai/guides/can-llms-control-robots) discusses an example from the [Astra evaluation, Table 2](https://arxiv.org/html/2609.24170v2). In simulation, GPT-6 Astra succeeded on 60% of push_T attempts and none of its tube insertions. DM0.5 reached 59.3% on tube insertion. These results belong to the RoboDojo study, separate from AXIS-Bench.
 
 The team uses XPolicyLab to run policies in both settings. The physical tasks differ from the simulated ones, so subtracting the two averages cannot tell you how much performance a policy loses when moving to hardware.
 
